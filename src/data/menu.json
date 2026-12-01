@@ -1,0 +1,582 @@
+{
+  "brand": {
+    "name": "حلواني فسدق",
+    "nameEn": "FOSDO2",
+    "tagline": "حلويات شرقية وغربية",
+    "taglineEn": "Eastern & Western Sweets",
+    "logo": "/images/logo.jpeg",
+    "heroImage": "/images/hero.jpg",
+    "fallbackImage": "/images/logo.jpeg",
+    "hours": "الفرع مفتوح حتى 12:00 م",
+    "hero": {
+      "badge": "قائمة الحلويات اليومية الطازجة",
+      "title": "أهلاً بكم في حلواني فسدق",
+      "subtitle": "أطايب الشرق الفاخرة وإبداع الباتيسري الغربي",
+      "body": "نقدم لكم دليل التذوق والأسعار المعتمدة داخل الفرع لكافة إبداعاتنا من السمن البلدي الطبيعي والفستق الحلبي الفاخر والشوكولاتة البلجيكية، طازجة يومياً من أفراننا إلى مائدتكم.",
+      "highlights": [
+        {
+          "title": "سمن بلدي 100%",
+          "subtitle": "مكونات طبيعية أصيلة",
+          "icon": "star"
+        },
+        {
+          "title": "فستق حلبي فاخر",
+          "subtitle": "محمص يومياً",
+          "icon": "award"
+        }
+      ],
+      "image": "/images/hero.jpg",
+      "captionTitle": "بوفيه الضيافة الملكي",
+      "captionSubtitle": "تجهيز صواني المناسبات والأعراس بحسب الطلب",
+      "captionChip": "أسعار استرشادية للفرع"
+    },
+    "contact": {
+      "facebookUrl": "https://www.facebook.com/share/1PNDPyxZ3Q/",
+      "facebookLabel": "صفحة فيسبوك",
+      "whatsappNumber": "",
+      "whatsappLabel": "اطلب عبر واتساب"
+    }
+  },
+  "currency": {
+    "code": "EGP",
+    "symbol": "ج.م",
+    "label": "جنيه",
+    "position": "after",
+    "locale": "en-US"
+  },
+  "categories": [
+    {
+      "id": "eastern-sweets",
+      "name": "الحلويات الشرقية",
+      "nameEn": "Eastern Sweets",
+      "defaultUnit": "كيلو",
+      "products": [
+        {
+          "id": "basbousa-plain",
+          "name": "بسبوسة سادة",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "basbousa-hazelnut",
+          "name": "بسبوسة بندق",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "basbousa-almond",
+          "name": "بسبوسة لوز",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "basbousa-nutella",
+          "name": "بسبوسة نوتيلا",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "basbousa-saudi",
+          "name": "بسبوسة سعودي",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "basbousa-turkish-lotus",
+          "name": "بسبوسة تركي لوتس",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "basbousa-turkish-red-velvet",
+          "name": "بسبوسة تركي ريد فلفت",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "bint-el-sultan",
+          "name": "بنت السلطان",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "harissa-stuffed",
+          "name": "هريسة محشية",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "basima",
+          "name": "بسيمة",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "konafa-cream",
+          "name": "كنافة كريمة",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "konafa-cheese",
+          "name": "كنافة جبنة",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "konafa-mango",
+          "name": "كنافة مانجا",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "konafa-osmanli",
+          "name": "كنافة عثمانلي",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "konafa-red-velvet",
+          "name": "كنافة ريد فلفت",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "konafa-fudge-cake",
+          "name": "كنافة فدج كيك",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "konafa-luxe",
+          "name": "كنافة لوكس",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "konafa-nutella",
+          "name": "كنافة نوتيلا",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "konafa-oreo",
+          "name": "كنافة اوريو",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "konafa-rolled",
+          "name": "كنافة ملفوفة",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "konafa-asawer",
+          "name": "كنافة اساور",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "konafa-cigar",
+          "name": "كنافة سيجار",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "konafa-bourma-nuts",
+          "name": "كنافة بورمه مكسرات",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "konafa-basma-dates",
+          "name": "كنافة بصمه عجوة",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "konafa-basma",
+          "name": "كنافة بصمه",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "konafa-nuts",
+          "name": "كنافة مكسرات",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "konafa-coconut",
+          "name": "كنافة جوز هند",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "gollash-nuts",
+          "name": "جلاش مكسرات",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "gollash-cream",
+          "name": "جلاش كريمة",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "gollash-fingers",
+          "name": "جلاش صوابع",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "gollash-hegab",
+          "name": "جلاش حجاب",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "gollash-asawer",
+          "name": "جلاش اساور",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "baklava",
+          "name": "بقلاوه",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "shahd-el-malika",
+          "name": "شهد الملكه",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "linza",
+          "name": "لينزا",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "loqmet-el-basha",
+          "name": "لقمه الباشا",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "brownies-cake",
+          "name": "كيك براونيز",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "aziziya",
+          "name": "عزيزية",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "hegaziya",
+          "name": "حجازية",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "cookies",
+          "name": "كوكيز",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "cupcake",
+          "name": "كب كيك",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "ramoush-el-set",
+          "name": "رموش الست",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "habiba",
+          "name": "حبيبة",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "shakalama",
+          "name": "شكلمة",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "balah-el-sham",
+          "name": "بلح الشام",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "sawabe-zeinab",
+          "name": "صوابع زينب",
+          "price": 180,
+          "image": "",
+          "available": true
+        }
+      ],
+      "description": "أصالة المذاق الشرقي بالسمن البلدي الفاخر وحشوات الفستق واللوز الطبيعي. تُحضر طازجة على مدار اليوم."
+    },
+    {
+      "id": "gateaux",
+      "name": "الجاتوهات",
+      "nameEn": "Gateaux",
+      "defaultUnit": "قطعة",
+      "products": [
+        {
+          "id": "gateaux-regular",
+          "name": "جاتوه عادة",
+          "price": 15,
+          "dozenPrice": 180,
+          "dozenUnit": "دستة",
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "gateaux-super",
+          "name": "جاتوه سوبر",
+          "price": 18.5,
+          "dozenPrice": 220,
+          "dozenUnit": "دستة",
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "gateaux-luxe",
+          "name": "جاتوه لوكس",
+          "price": 21,
+          "dozenPrice": 252,
+          "dozenUnit": "دستة",
+          "image": "",
+          "available": true
+        }
+      ],
+      "description": "قطع جاتوه مصنوعة بفن الباتيسري الرفيع، موس الشوكولاتة البلجيكية، الفانيلا الطبيعية، وإبداع الفستق."
+    },
+    {
+      "id": "packaged-cups",
+      "name": "المعلبات",
+      "nameEn": "Packaged & Cups",
+      "defaultUnit": "قطعة",
+      "products": [
+        {
+          "id": "cup-despacito-small",
+          "name": "ديسباسيتو صغير",
+          "price": 20,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "cup-despacito-large",
+          "name": "ديسباسيتو كبير",
+          "price": 45,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "cup-fudge",
+          "name": "كاب فدج",
+          "price": 25,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "cup-red-velvet",
+          "name": "كاب ريد فلفت",
+          "price": 20,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "cup-gateaux-small",
+          "name": "كاب جاتوه صغير",
+          "price": 10,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "cup-gateaux-large",
+          "name": "كاب جاتوه كبير",
+          "price": 15,
+          "image": "",
+          "available": true
+        }
+      ],
+      "description": "أكواب الحلويات المعاصرة والديسباسيتو البرازيلي الغني بالشوكولاتة والكريمة، جاهزة للاستمتاع الفردي الفوري."
+    },
+    {
+      "id": "tortes",
+      "name": "التورت",
+      "nameEn": "Tortes",
+      "products": [
+        {
+          "id": "torte-size-16",
+          "name": "مقاس 16",
+          "price": 140,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "torte-size-18",
+          "name": "مقاس 18",
+          "price": 180,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "torte-size-20",
+          "name": "مقاس 20",
+          "price": 230,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "torte-size-22",
+          "name": "مقاس 22",
+          "price": 280,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "torte-size-24",
+          "name": "مقاس 24",
+          "price": 350,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "torte-size-26",
+          "name": "مقاس 26",
+          "price": 400,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "torte-heart-small",
+          "name": "قلب صغير",
+          "price": 220,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "torte-heart-medium",
+          "name": "قلب وسط",
+          "price": 350,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "torte-20x20",
+          "name": "20×20",
+          "price": 280,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "torte-25x25",
+          "name": "25×25",
+          "price": 430,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "torte-30x30",
+          "name": "30×30",
+          "price": 550,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "torte-30x40",
+          "name": "30×40",
+          "price": 700,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "torte-40x40",
+          "name": "40×40",
+          "price": 850,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "torte-40x60",
+          "name": "40×60",
+          "price": 1000,
+          "image": "",
+          "available": true
+        }
+      ],
+      "description": "تورتات احتفالية بتصاميم عصرية ونكهات متباينة (نصف فواكه طازجة ونصف شوكولاتة أو فستق خالص) تناسب جميع المقاسات."
+    }
+  ],
+  "footer": {
+    "summary": "أصالة الضيافة الشرقية وفنون الحلويات الغربية الراقية، مصنوعة بشغف وحرفية يومياً بأجود المكونات الطبيعية.",
+    "hoursTitle": "ساعات العمل واستقبال الزوار",
+    "hoursDetail": "يومياً: من ٩:٠٠ صباحاً حتى ١٢:٠٠ منتصف الليل",
+    "serviceNote": "الخدمة متوفرة للطلبات الداخلية والسفري",
+    "contactTitle": "التواصل والطلبات",
+    "copyright": "© 2026 حلواني فسدق (FOSDO2). قائمة طعام رقمية مخصصة للتصفح داخل الفرع.",
+    "credit": "صُنع بحرفية وفخر"
+  }
+}
