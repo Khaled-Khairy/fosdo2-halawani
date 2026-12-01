@@ -8,12 +8,6 @@ A mobile-first, RTL Arabic digital menu for **حلواني فسدق (FOSDO2)** b
 
 ![FOSDO2 Display Counter Banner](public/images/hero.jpg)
 
-## Visuals & Design Reference
-
-| Brand Logo | Site Hero Banner | Stitch UI Design Reference |
-| :---: | :---: | :---: |
-| <img src="public/images/logo.jpeg" alt="FOSDO2 Brand Logo" width="220" /> | <img src="public/images/hero.jpg" alt="FOSDO2 Hero Showcase" width="320" /> | <img src="references/screen.png" alt="Stitch UI Layout Reference" width="220" /> |
-
 ## Features
 
 - **Single Source of Truth (`src/data/menu.json`)**: Brand details, currency formatting, categories, products, prices, and availability are driven entirely by JSON and validated at startup.
