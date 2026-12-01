@@ -5,6 +5,8 @@ import { Footer } from "./components/Footer";
 import { Header } from "./components/Header";
 import { getVisibleCategories, menu } from "./data/menu";
 
+type MobileCardLayout = "detailed" | "compact";
+
 export default function App() {
   const { brand, currency, categories, footer } = menu;
   const visibleCategories = useMemo(
@@ -15,6 +17,8 @@ export default function App() {
   const [selectedCategoryId, setSelectedCategoryId] = useState<string>(
     visibleCategories[0]?.id ?? "",
   );
+  const [mobileLayout, setMobileLayout] =
+    useState<MobileCardLayout>("detailed");
   const navWrapperRef = useRef<HTMLDivElement | null>(null);
   const isManualScrollRef = useRef(false);
   const manualIdleTimerRef = useRef<number | null>(null);
@@ -166,6 +170,16 @@ export default function App() {
     window.scrollTo({ top: targetTop, behavior: "smooth" });
   }, []);
 
+  const handleSelectDetailed = useCallback(() => {
+    setMobileLayout("detailed");
+  }, []);
+
+  const handleSelectCompact = useCallback(() => {
+    setMobileLayout("compact");
+  }, []);
+
+  const isCompact = mobileLayout === "compact";
+
   return (
     <>
       <Header brand={brand} />
@@ -177,16 +191,86 @@ export default function App() {
         onSelectCategory={handleSelectCategory}
       />
 
-      <main className="menu-container menu-main">
+      <main
+        className={
+          isCompact
+            ? "menu-container menu-main menu-main--compact"
+            : "menu-container menu-main"
+        }
+      >
         {visibleCategories.length > 0 ? (
-          visibleCategories.map((category) => (
-            <CategorySection
-              key={category.id}
-              category={category}
-              currency={currency}
-              fallbackImage={brand.fallbackImage}
-            />
-          ))
+          <>
+            <div
+              className="mobile-layout-bar"
+              role="group"
+              aria-label="طريقة عرض الأصناف"
+            >
+              <button
+                type="button"
+                className={
+                  !isCompact
+                    ? "layout-toggle-btn layout-toggle-btn--active"
+                    : "layout-toggle-btn"
+                }
+                aria-pressed={!isCompact}
+                onClick={handleSelectDetailed}
+              >
+                <svg
+                  width="15"
+                  height="15"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="3" y="4" width="18" height="7" rx="2" />
+                  <rect x="3" y="13" width="18" height="7" rx="2" />
+                </svg>
+                <span>عرض مفصل</span>
+              </button>
+
+              <button
+                type="button"
+                className={
+                  isCompact
+                    ? "layout-toggle-btn layout-toggle-btn--active"
+                    : "layout-toggle-btn"
+                }
+                aria-pressed={isCompact}
+                onClick={handleSelectCompact}
+              >
+                <svg
+                  width="15"
+                  height="15"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="3" y="3" width="7" height="7" rx="1.5" />
+                  <rect x="14" y="3" width="7" height="7" rx="1.5" />
+                  <rect x="3" y="14" width="7" height="7" rx="1.5" />
+                  <rect x="14" y="14" width="7" height="7" rx="1.5" />
+                </svg>
+                <span>عرض مختصر</span>
+              </button>
+            </div>
+
+            {visibleCategories.map((category) => (
+              <CategorySection
+                key={category.id}
+                category={category}
+                currency={currency}
+                fallbackImage={brand.fallbackImage}
+              />
+            ))}
+          </>
         ) : (
           <div className="empty-state">
             <p>{brand.tagline}</p>
