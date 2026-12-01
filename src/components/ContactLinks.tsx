@@ -68,15 +68,7 @@ export const ContactLinks = memo(function ContactLinks({
           >
             <path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5h1.7V5c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2V11H7.5v3h2.7v8h3.3Z" />
           </svg>
-          {contact?.facebookLabel ? (
-            <span
-              className={
-                variant === "header" ? "contact-pill-label-desktop" : undefined
-              }
-            >
-              {contact.facebookLabel}
-            </span>
-          ) : null}
+          {contact?.facebookLabel ? <span>{contact.facebookLabel}</span> : null}
         </a>
       ) : null}
     </div>
