@@ -9,11 +9,13 @@
 html {
   direction: rtl;
   scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 body {
   margin: 0;
   min-height: 100vh;
+  overflow-x: clip;
   background: var(--background);
   color: var(--brand-charcoal);
   font-family: var(--font-family);
@@ -92,6 +94,7 @@ button:focus-visible {
   display: flex;
   align-items: center;
   gap: 0.625rem;
+  flex: 1;
   min-width: 0;
 }
 
@@ -286,6 +289,7 @@ button:focus-visible {
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
+  min-width: 0;
 }
 
 .hero-badge {
@@ -343,6 +347,7 @@ button:focus-visible {
 
 .hero-media-frame {
   position: relative;
+  min-width: 0;
 }
 
 .hero-media {
@@ -460,6 +465,8 @@ button:focus-visible {
   scroll-padding-inline: 0.5rem;
   padding-block: 0.125rem;
   flex: 1;
+  min-width: 0;
+  width: 100%;
 }
 
 .category-nav-list::-webkit-scrollbar {
@@ -811,6 +818,7 @@ button:focus-visible {
 
 .product-details-bar {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 0.5rem;
@@ -927,6 +935,7 @@ button:focus-visible {
   grid-template-columns: 1fr;
   gap: 0.25rem;
   min-width: 0;
+  overflow-x: auto;
 }
 
 @media (min-width: 768px) {
@@ -986,7 +995,7 @@ button:focus-visible {
 
 .torte-table th:first-child,
 .torte-table td:first-child {
-  padding-inline-end: 1.5rem;
+  padding-inline-end: 0.875rem;
 }
 
 .torte-table tbody tr {
@@ -1005,7 +1014,19 @@ button:focus-visible {
 .torte-table td.torte-table-price-col {
   text-align: end;
   white-space: nowrap;
-  padding-inline-start: 1.5rem;
+  padding-inline-start: 0.875rem;
+}
+
+@media (min-width: 640px) {
+  .torte-table th:first-child,
+  .torte-table td:first-child {
+    padding-inline-end: 1.5rem;
+  }
+
+  .torte-table th.torte-table-price-col,
+  .torte-table td.torte-table-price-col {
+    padding-inline-start: 1.5rem;
+  }
 }
 
 .torte-size-name {
@@ -1155,6 +1176,7 @@ button:focus-visible {
 
 .footer-col-brand {
   max-width: 24rem;
+  min-width: 0;
 }
 
 .footer-brand {
@@ -1192,6 +1214,7 @@ button:focus-visible {
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
+  min-width: 0;
 }
 
 .footer-heading {

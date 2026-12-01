@@ -32,7 +32,6 @@ A mobile-first, RTL Arabic digital menu for **حلواني فسدق (FOSDO2)** b
 ```text
 ├── index.html
 ├── public/
-│   ├── favicon.svg
 │   └── images/
 │       ├── hero.jpg
 │       └── logo.jpeg
