@@ -15,7 +15,10 @@ export default function App() {
   const [selectedCategoryId, setSelectedCategoryId] = useState<string>(
     visibleCategories[0]?.id ?? "",
   );
-  const manualScrollUntilRef = useRef<number>(0);
+  const navWrapperRef = useRef<HTMLDivElement | null>(null);
+  const isManualScrollRef = useRef(false);
+  const manualIdleTimerRef = useRef<number | null>(null);
+  const manualMaxTimerRef = useRef<number | null>(null);
 
   const activeCategoryId = visibleCategories.some(
     (category) => category.id === selectedCategoryId,
@@ -23,47 +26,144 @@ export default function App() {
     ? selectedCategoryId
     : (visibleCategories[0]?.id ?? "");
 
+  const updateActiveFromScroll = useCallback(() => {
+    if (visibleCategories.length === 0) {
+      return;
+    }
+
+    const navHeight =
+      navWrapperRef.current?.getBoundingClientRect().height ?? 64;
+    const triggerY = navHeight + 40;
+
+    const atPageBottom =
+      window.innerHeight + window.scrollY >=
+      document.documentElement.scrollHeight - 16;
+
+    if (atPageBottom) {
+      const lastCategory = visibleCategories[visibleCategories.length - 1];
+      if (lastCategory) {
+        setSelectedCategoryId(lastCategory.id);
+      }
+      return;
+    }
+
+    let currentId = visibleCategories[0].id;
+    for (const category of visibleCategories) {
+      const el = document.getElementById(category.id);
+      if (el && el.getBoundingClientRect().top <= triggerY) {
+        currentId = category.id;
+      }
+    }
+    setSelectedCategoryId(currentId);
+  }, [visibleCategories]);
+
   useEffect(() => {
     if (visibleCategories.length === 0) {
       return;
     }
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        if (Date.now() < manualScrollUntilRef.current) {
-          return;
-        }
-        const visibleEntry = entries
-          .filter((entry) => entry.isIntersecting)
-          .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)[0];
+    let rafId = 0;
 
-        if (visibleEntry?.target.id) {
-          setSelectedCategoryId(visibleEntry.target.id);
-        }
-      },
-      {
-        rootMargin: "-15% 0px -65% 0px",
-        threshold: 0,
-      },
-    );
-
-    for (const category of visibleCategories) {
-      const element = document.getElementById(category.id);
-      if (element) {
-        observer.observe(element);
+    const clearManualLock = (syncNow: boolean) => {
+      if (manualIdleTimerRef.current !== null) {
+        window.clearTimeout(manualIdleTimerRef.current);
+        manualIdleTimerRef.current = null;
       }
-    }
+      if (manualMaxTimerRef.current !== null) {
+        window.clearTimeout(manualMaxTimerRef.current);
+        manualMaxTimerRef.current = null;
+      }
+      if (isManualScrollRef.current) {
+        isManualScrollRef.current = false;
+        if (syncNow) {
+          updateActiveFromScroll();
+        }
+      }
+    };
 
-    return () => observer.disconnect();
-  }, [visibleCategories]);
+    const handleScroll = () => {
+      if (isManualScrollRef.current) {
+        if (manualIdleTimerRef.current !== null) {
+          window.clearTimeout(manualIdleTimerRef.current);
+        }
+        manualIdleTimerRef.current = window.setTimeout(() => {
+          clearManualLock(true);
+        }, 120);
+        return;
+      }
+
+      if (rafId === 0) {
+        rafId = window.requestAnimationFrame(() => {
+          rafId = 0;
+          updateActiveFromScroll();
+        });
+      }
+    };
+
+    const handleUserInput = () => clearManualLock(true);
+    const handleScrollEnd = () => clearManualLock(true);
+
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    window.addEventListener("scrollend", handleScrollEnd, { passive: true });
+    window.addEventListener("touchstart", handleUserInput, { passive: true });
+    window.addEventListener("wheel", handleUserInput, { passive: true });
+    window.addEventListener("pointerdown", handleUserInput, { passive: true });
+    window.addEventListener("keydown", handleUserInput, { passive: true });
+
+    return () => {
+      if (rafId !== 0) {
+        window.cancelAnimationFrame(rafId);
+      }
+      clearManualLock(false);
+      window.removeEventListener("scroll", handleScroll);
+      window.removeEventListener("scrollend", handleScrollEnd);
+      window.removeEventListener("touchstart", handleUserInput);
+      window.removeEventListener("wheel", handleUserInput);
+      window.removeEventListener("pointerdown", handleUserInput);
+      window.removeEventListener("keydown", handleUserInput);
+    };
+  }, [visibleCategories, updateActiveFromScroll]);
 
   const handleSelectCategory = useCallback((categoryId: string) => {
     setSelectedCategoryId(categoryId);
-    manualScrollUntilRef.current = Date.now() + 700;
+
     const section = document.getElementById(categoryId);
-    if (section) {
-      section.scrollIntoView({ behavior: "smooth", block: "start" });
+    if (!section) {
+      return;
     }
+
+    const navHeight =
+      navWrapperRef.current?.getBoundingClientRect().height ?? 64;
+    const maxScrollTop = Math.max(
+      0,
+      document.documentElement.scrollHeight - window.innerHeight,
+    );
+    const targetTop = Math.min(
+      maxScrollTop,
+      Math.max(
+        0,
+        section.getBoundingClientRect().top + window.scrollY - navHeight - 16,
+      ),
+    );
+
+    if (Math.abs(targetTop - window.scrollY) <= 2) {
+      isManualScrollRef.current = false;
+      return;
+    }
+
+    isManualScrollRef.current = true;
+    if (manualIdleTimerRef.current !== null) {
+      window.clearTimeout(manualIdleTimerRef.current);
+    }
+    if (manualMaxTimerRef.current !== null) {
+      window.clearTimeout(manualMaxTimerRef.current);
+    }
+    manualMaxTimerRef.current = window.setTimeout(() => {
+      isManualScrollRef.current = false;
+      manualMaxTimerRef.current = null;
+    }, 1500);
+
+    window.scrollTo({ top: targetTop, behavior: "smooth" });
   }, []);
 
   return (
@@ -71,6 +171,7 @@ export default function App() {
       <Header brand={brand} />
 
       <CategoryNavigation
+        ref={navWrapperRef}
         categories={visibleCategories}
         activeCategoryId={activeCategoryId}
         onSelectCategory={handleSelectCategory}
