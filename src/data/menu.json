@@ -13,18 +13,6 @@
       "title": "أهلاً بكم في حلواني فسدق",
       "subtitle": "أطايب الشرق الفاخرة وإبداع الباتيسري الغربي",
       "body": "نقدم لكم دليل التذوق والأسعار المعتمدة داخل الفرع لكافة إبداعاتنا من السمن البلدي الطبيعي والفستق الحلبي الفاخر والشوكولاتة البلجيكية، طازجة يومياً من أفراننا إلى مائدتكم.",
-      "highlights": [
-        {
-          "title": "سمن بلدي 100%",
-          "subtitle": "مكونات طبيعية أصيلة",
-          "icon": "star"
-        },
-        {
-          "title": "فستق حلبي فاخر",
-          "subtitle": "محمص يومياً",
-          "icon": "award"
-        }
-      ],
       "image": "/images/hero.jpg",
       "captionTitle": "بوفيه الضيافة الملكي",
       "captionSubtitle": "تجهيز صواني المناسبات والأعراس بحسب الطلب",
@@ -56,322 +44,644 @@
           "name": "بسبوسة سادة",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Classic Plain Basbousa",
+          "description": "سميد ناعم معجون بالسمن البلدي الطبيعي ومُحلى بقطر العسل الخفيف.",
+          "details": {
+            "primary": "سمن بلدي خالص",
+            "secondary": "طازجة يومياً",
+            "icon": "utensils"
+          }
         },
         {
           "id": "basbousa-hazelnut",
           "name": "بسبوسة بندق",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Roasted Hazelnut Basbousa",
+          "description": "بسبوسة السمن البلدي الذهبية مغطاة بأنصاف البندق المحمص المقرمش.",
+          "details": {
+            "primary": "سمن بلدي خالص",
+            "secondary": "بندق محمص",
+            "icon": "utensils"
+          }
         },
         {
           "id": "basbousa-almond",
           "name": "بسبوسة لوز",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Roasted Almond Basbousa",
+          "description": "بسبوسة سميد طرية مزينة بحبات اللوز المقشر المحمص والقطر الخفيف.",
+          "details": {
+            "primary": "سمن بلدي خالص",
+            "secondary": "لوز طبيعي",
+            "icon": "utensils"
+          }
         },
         {
           "id": "basbousa-nutella",
           "name": "بسبوسة نوتيلا",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Nutella Chocolate Basbousa",
+          "description": "بسبوسة شرقية غنية بطبقة من كريمة البندق والشوكولاتة نوتيلا.",
+          "details": {
+            "primary": "حشوة نوتيلا",
+            "secondary": "تحضير يومي",
+            "icon": "sparkles"
+          }
         },
         {
           "id": "basbousa-saudi",
           "name": "بسبوسة سعودي",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Saudi Cream Basbousa",
+          "description": "بسبوسة محشوة بطبقة قشطة غنية ومخبوزة حتى اللون الذهبي.",
+          "details": {
+            "primary": "قشطة طازجة",
+            "secondary": "وصفة تقليدية",
+            "icon": "utensils"
+          }
         },
         {
           "id": "basbousa-turkish-lotus",
           "name": "بسبوسة تركي لوتس",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Turkish Lotus Basbousa",
+          "description": "بسبوسة تركية ناعمة مع طبقة زبدة اللوتس والبسكويت المطحون.",
+          "details": {
+            "primary": "كريمة اللوتس",
+            "secondary": "طعم غني",
+            "icon": "sparkles"
+          }
         },
         {
           "id": "basbousa-turkish-red-velvet",
           "name": "بسبوسة تركي ريد فلفت",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Turkish Red Velvet Basbousa",
+          "description": "بسبوسة تركية بمذاق الريد فلفت الفاخر ولمسة كريمة ناعمة.",
+          "details": {
+            "primary": "ريد فلفت",
+            "secondary": "إصدار خاص",
+            "icon": "sparkles"
+          }
         },
         {
           "id": "bint-el-sultan",
           "name": "بنت السلطان",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Bint El Sultan Pastry",
+          "description": "حلوى شرقية كلاسيكية بمزيج السميد وجوز الهند والمكسرات.",
+          "details": {
+            "primary": "سمن بلدي",
+            "secondary": "وصفة شرقية",
+            "icon": "utensils"
+          }
         },
         {
           "id": "harissa-stuffed",
           "name": "هريسة محشية",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Stuffed Almond Harissa",
+          "description": "هريسة سميد ذهبية محشوة بالمكسرات وجوز الهند ومشربة بالقطر.",
+          "details": {
+            "primary": "حشوة مكسرات",
+            "secondary": "قوام متماسك",
+            "icon": "layers"
+          }
         },
         {
           "id": "basima",
           "name": "بسيمة",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Coconut Basima",
+          "description": "بسيمة جوز الهند الطرية مخبوزة بالسمن البلدي ومغطاة بالشربات الخفيف.",
+          "details": {
+            "primary": "جوز هند طبيعي",
+            "secondary": "سمن بلدي",
+            "icon": "utensils"
+          }
         },
         {
           "id": "konafa-cream",
           "name": "كنافة كريمة",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Royal Cream Konafa",
+          "description": "شعيرات كنافة ذهبية مقرمشة محشوة بالكريمة اللباني الطازجة.",
+          "details": {
+            "primary": "كريمة طازجة",
+            "secondary": "خفيفة السكر",
+            "icon": "sparkles"
+          }
         },
         {
           "id": "konafa-cheese",
           "name": "كنافة جبنة",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Sweet Cheese Konafa",
+          "description": "كنافة ناعمة محشوة بجبنة عكاوي محلاة تذوب مع القطر الدافئ.",
+          "details": {
+            "primary": "جبنة طبيعية",
+            "secondary": "تُحضر طازجة",
+            "icon": "utensils"
+          }
         },
         {
           "id": "konafa-mango",
           "name": "كنافة مانجا",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Fresh Mango Cream Konafa",
+          "description": "طبقات كنافة محمصة مع الكريمة وقطع المانجو الطبيعية الطازجة.",
+          "details": {
+            "primary": "مانجو طبيعي",
+            "secondary": "كريمة مخفوقة",
+            "icon": "sparkles"
+          }
         },
         {
           "id": "konafa-osmanli",
           "name": "كنافة عثمانلي",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Osmanli Layered Konafa",
+          "description": "طبقات كنافة مقرمشة مع القشطة والمكسرات على الطريقة العثمانية.",
+          "details": {
+            "primary": "طبقات مقرمشة",
+            "secondary": "قشطة فاخرة",
+            "icon": "layers"
+          }
         },
         {
           "id": "konafa-red-velvet",
           "name": "كنافة ريد فلفت",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Red Velvet Cream Konafa",
+          "description": "كنافة مقرمشة ممزوجة بكيك الريد فلفت وكريمة الجبنة الغنية.",
+          "details": {
+            "primary": "ريد فلفت",
+            "secondary": "كريمة ناعمة",
+            "icon": "layers"
+          }
         },
         {
           "id": "konafa-fudge-cake",
           "name": "كنافة فدج كيك",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Chocolate Fudge Cake Konafa",
+          "description": "مزيج الكنافة الذهبية مع فدج الشوكولاتة الغني وصوص الكاكاو.",
+          "details": {
+            "primary": "فدج شوكولاتة",
+            "secondary": "مذاق غني",
+            "icon": "sparkles"
+          }
         },
         {
           "id": "konafa-luxe",
           "name": "كنافة لوكس",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Luxe Assorted Konafa",
+          "description": "كنافة فاخرة محضرة بالسمن البلدي وتشكيلة مختارة من الحشوات.",
+          "details": {
+            "primary": "تشكيلة فاخرة",
+            "secondary": "سمن بلدي",
+            "icon": "sparkles"
+          }
         },
         {
           "id": "konafa-nutella",
           "name": "كنافة نوتيلا",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Nutella Chocolate Konafa",
+          "description": "كنافة محمصة ومقرمشة غنية بطبقة وفيرة من شوكولاتة نوتيلا.",
+          "details": {
+            "primary": "شوكولاتة نوتيلا",
+            "secondary": "قرمشة ذهبية",
+            "icon": "sparkles"
+          }
         },
         {
           "id": "konafa-oreo",
           "name": "كنافة اوريو",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Oreo Cookies & Cream Konafa",
+          "description": "كنافة بالكريمة البيضاء وقطع بسكويت الأوريو المقرمش.",
+          "details": {
+            "primary": "بسكويت أوريو",
+            "secondary": "كريمة فانيليا",
+            "icon": "sparkles"
+          }
         },
         {
           "id": "konafa-rolled",
           "name": "كنافة ملفوفة",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Rolled Crispy Konafa",
+          "description": "أصابع كنافة ملفوفة بعناية ومحمصة بالسمن البلدي حتى القرمشة.",
+          "details": {
+            "primary": "لف يدوي",
+            "secondary": "قرمشة خفيفة",
+            "icon": "layers"
+          }
         },
         {
           "id": "konafa-asawer",
           "name": "كنافة اساور",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Asawer Nest Konafa",
+          "description": "أساور كنافة ذهبية مقرمشة محشوة بالكريمة أو المكسرات الفاخرة.",
+          "details": {
+            "primary": "أساور مقرمشة",
+            "secondary": "سمن بلدي",
+            "icon": "sparkles"
+          }
         },
         {
           "id": "konafa-cigar",
           "name": "كنافة سيجار",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Crispy Cigar Konafa",
+          "description": "لفائف كنافة رفيعة مقرمشة محشوة بالمكسرات ومشربة بعسل خفيف.",
+          "details": {
+            "primary": "لفائف رفيعة",
+            "secondary": "عسل خفيف",
+            "icon": "layers"
+          }
         },
         {
           "id": "konafa-bourma-nuts",
           "name": "كنافة بورمه مكسرات",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Nut Bourma Konafa",
+          "description": "كنافة بورمة ملفوفة على قلب غني من المكسرات المحمصة الكاملة.",
+          "details": {
+            "primary": "مكسرات كاملة",
+            "secondary": "سمن بلدي",
+            "icon": "utensils"
+          }
         },
         {
           "id": "konafa-basma-dates",
           "name": "كنافة بصمه عجوة",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Date-Stuffed Basma Konafa",
+          "description": "كنافة بصمة مضغوطة محشوة بعجوة التمر الطبيعي ونكهة الهيل.",
+          "details": {
+            "primary": "عجوة طبيعية",
+            "secondary": "وصفة شرقية",
+            "icon": "utensils"
+          }
         },
         {
           "id": "konafa-basma",
           "name": "كنافة بصمه",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Classic Basma Konafa",
+          "description": "كنافة بصمة تقليدية بقوام متماسك ولون ذهبي محمص بعناية.",
+          "details": {
+            "primary": "سمن بلدي خالص",
+            "secondary": "طازجة يومياً",
+            "icon": "utensils"
+          }
         },
         {
           "id": "konafa-nuts",
           "name": "كنافة مكسرات",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Mixed Nuts Konafa",
+          "description": "كنافة ذهبية محشوة بتشكيلة فاخرة من البندق واللوز والفستق.",
+          "details": {
+            "primary": "مكسرات محمصة",
+            "secondary": "سمن بلدي",
+            "icon": "utensils"
+          }
         },
         {
           "id": "konafa-coconut",
           "name": "كنافة جوز هند",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Coconut Konafa",
+          "description": "كنافة محمصة محشوة بجوز الهند المبشور والزبيب والمكسرات.",
+          "details": {
+            "primary": "جوز هند",
+            "secondary": "مذاق تقليدي",
+            "icon": "utensils"
+          }
         },
         {
           "id": "gollash-nuts",
           "name": "جلاش مكسرات",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Crispy Nuts Gollash",
+          "description": "طبقات رقائق الجلاش المورقة بالسمن البلدي ومحشوة بالمكسرات.",
+          "details": {
+            "primary": "رقائق هشة",
+            "secondary": "مكسرات محمصة",
+            "icon": "layers"
+          }
         },
         {
           "id": "gollash-cream",
           "name": "جلاش كريمة",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Cream-Filled Gollash",
+          "description": "رقائق جلاش ذهبية مقرمشة من الخارج ومحشوة بالكريمة الطازجة.",
+          "details": {
+            "primary": "كريمة طازجة",
+            "secondary": "رقائق مورقة",
+            "icon": "layers"
+          }
         },
         {
           "id": "gollash-fingers",
           "name": "جلاش صوابع",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Gollash Pastry Fingers",
+          "description": "أصابع جلاش مقرمشة محشوة بالمكسرات ومُحلاة بشربات خفيف.",
+          "details": {
+            "primary": "قرمشة يومية",
+            "secondary": "حشوة مكسرات",
+            "icon": "layers"
+          }
         },
         {
           "id": "gollash-hegab",
           "name": "جلاش حجاب",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Triangle Pocket Gollash",
+          "description": "مثلثات جلاش مورقة محشوة بالكريمة والمكسرات على الطريقة الكلاسيكية.",
+          "details": {
+            "primary": "رقائق مورقة",
+            "secondary": "حشوة غنية",
+            "icon": "layers"
+          }
         },
         {
           "id": "gollash-asawer",
           "name": "جلاش اساور",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Asawer Gollash Rings",
+          "description": "أعشاش جلاش مقرمشة بشكل أساور محشوة بالمكسرات المحمصة.",
+          "details": {
+            "primary": "تشكيل يدوي",
+            "secondary": "مكسرات محمصة",
+            "icon": "sparkles"
+          }
         },
         {
           "id": "baklava",
           "name": "بقلاوه",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Artisanal Baklava",
+          "description": "طبقات بقلاوة رقيقة مورقة بالسمن البلدي ومحشوة بالمكسرات الفاخرة.",
+          "details": {
+            "primary": "سمن بلدي خالص",
+            "secondary": "مكسرات طبيعية",
+            "icon": "sparkles"
+          }
         },
         {
           "id": "shahd-el-malika",
           "name": "شهد الملكه",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Shahd El Malika Sweet",
+          "description": "حلوى شرقية مميزة بقوام جوز الهند والسميد الهش والقطر المتوازن.",
+          "details": {
+            "primary": "جوز هند وسميد",
+            "secondary": "نكهة أصيلة",
+            "icon": "utensils"
+          }
         },
         {
           "id": "linza",
           "name": "لينزا",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Traditional Egyptian Linza",
+          "description": "تارت شرقي كلاسيكي بعجينة جوز الهند والزبدة محشو بالكريمة.",
+          "details": {
+            "primary": "كريمة وجوز هند",
+            "secondary": "تُخبز يومياً",
+            "icon": "layers"
+          }
         },
         {
           "id": "loqmet-el-basha",
           "name": "لقمه الباشا",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Loqmet El Basha Roll",
+          "description": "لفائف حليب وكاكاو ناعمة ملفوفة على كريمة خفيفة وجوز هند.",
+          "details": {
+            "primary": "قوام ناعم",
+            "secondary": "كريمة خفيفة",
+            "icon": "sparkles"
+          }
         },
         {
           "id": "brownies-cake",
           "name": "كيك براونيز",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Chocolate Fudge Brownies",
+          "description": "قطع براونيز غنية بالكاكاو والشوكولاتة الداكنة وقوام طري.",
+          "details": {
+            "primary": "شوكولاتة غنية",
+            "secondary": "تُخبز طازجة",
+            "icon": "sparkles"
+          }
         },
         {
           "id": "aziziya",
           "name": "عزيزية",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Egyptian Aziziya Pudding",
+          "description": "عزيزية دمياطي كلاسيكية بالحليب والفانيليا ووجه محمر بالسمن البلدي.",
+          "details": {
+            "primary": "حليب طازج",
+            "secondary": "وصفة دمياطية",
+            "icon": "utensils"
+          }
         },
         {
           "id": "hegaziya",
           "name": "حجازية",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Cinnamon Walnut Hegaziya",
+          "description": "طبقات سميد بالسمن محشوة بمزيج القرفة والجوز والسكر البني.",
+          "details": {
+            "primary": "قرفة ومكسرات",
+            "secondary": "تحضير يومي",
+            "icon": "utensils"
+          }
         },
         {
           "id": "cookies",
           "name": "كوكيز",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Chocolate Chip Cookies",
+          "description": "كوكيز زبدة مقرمشة الأطراف وطرية من الداخل بقطع الشوكولاتة.",
+          "details": {
+            "primary": "زبدة طبيعية",
+            "secondary": "قطع شوكولاتة",
+            "icon": "sparkles"
+          }
         },
         {
           "id": "cupcake",
           "name": "كب كيك",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Assorted Fresh Cupcakes",
+          "description": "كب كيك إسفنجي خفيف بنكهات الفانيليا والشوكولاتة والكريمة.",
+          "details": {
+            "primary": "نكهات متنوعة",
+            "secondary": "تُخبز طازجة",
+            "icon": "sparkles"
+          }
         },
         {
           "id": "ramoush-el-set",
           "name": "رموش الست",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Ramoush El Set Semolina",
+          "description": "بسكويت سميد شرقي يذوب في الفم محضر بالسمن البلدي والقطر الخفيف.",
+          "details": {
+            "primary": "سمن بلدي",
+            "secondary": "قوام ناعم",
+            "icon": "utensils"
+          }
         },
         {
           "id": "habiba",
           "name": "حبيبة",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Habiba Oriental Pastry",
+          "description": "حلوى شرقية خفيفة بطبقات السميد والكريمة والمكسرات المحمصة.",
+          "details": {
+            "primary": "سمن بلدي",
+            "secondary": "وصفة خاصة",
+            "icon": "utensils"
+          }
         },
         {
           "id": "shakalama",
           "name": "شكلمة",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Coconut Shakalama Bites",
+          "description": "أقراص جوز الهند الطرية المخبوزة حتى تكتسب لوناً ذهبياً خفيفاً.",
+          "details": {
+            "primary": "جوز هند طبيعي",
+            "secondary": "طازجة يومياً",
+            "icon": "utensils"
+          }
         },
         {
           "id": "balah-el-sham",
           "name": "بلح الشام",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Crispy Balah El Sham",
+          "description": "أصابع بلح الشام الذهبية المقرمشة من الخارج والطرية من الداخل.",
+          "details": {
+            "primary": "قرمشة ذهبية",
+            "secondary": "عسل خفيف",
+            "icon": "sparkles"
+          }
         },
         {
           "id": "sawabe-zeinab",
           "name": "صوابع زينب",
           "price": 180,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Crispy Sawabe Zeinab",
+          "description": "أصابع سميد مقرمشة منقوعة في شربات خفيف بنكهة شرقية أصيلة.",
+          "details": {
+            "primary": "قرمشة تقليدية",
+            "secondary": "تُقلى طازجة",
+            "icon": "utensils"
+          }
         }
       ],
       "description": "أصالة المذاق الشرقي بالسمن البلدي الفاخر وحشوات الفستق واللوز الطبيعي. تُحضر طازجة على مدار اليوم."
@@ -389,7 +699,14 @@
           "dozenPrice": 180,
           "dozenUnit": "دستة",
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Classic Assorted Gateaux",
+          "description": "تشكيلة كلاسيكية من كعك الإسفنج الرطب بكريمة الفانيليا والشوكولاتة.",
+          "details": {
+            "primary": "إسفنج طازج",
+            "secondary": "نكهات كلاسيكية",
+            "icon": "layers"
+          }
         },
         {
           "id": "gateaux-super",
@@ -398,7 +715,14 @@
           "dozenPrice": 220,
           "dozenUnit": "دستة",
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Super Mousse Gateaux",
+          "description": "طبقات موس غنية بكريمة الشوكولاتة والكراميل ونكهات الفواكه.",
+          "details": {
+            "primary": "طبقات موس",
+            "secondary": "الفئة الممتازة",
+            "icon": "sparkles"
+          }
         },
         {
           "id": "gateaux-luxe",
@@ -407,7 +731,14 @@
           "dozenPrice": 252,
           "dozenUnit": "دستة",
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Luxe Gourmet Gateaux",
+          "description": "أنتريميه فاخر بنكهات الفستق والشوكولاتة البلجيكية والميلفيه المقرمش.",
+          "details": {
+            "primary": "شوكولاتة بلجيكية",
+            "secondary": "الفئة الفاخرة",
+            "icon": "sparkles"
+          }
         }
       ],
       "description": "قطع جاتوه مصنوعة بفن الباتيسري الرفيع، موس الشوكولاتة البلجيكية، الفانيلا الطبيعية، وإبداع الفستق."
@@ -423,42 +754,84 @@
           "name": "ديسباسيتو صغير",
           "price": 20,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Individual Despacito Cup",
+          "description": "كيك شوكولاتة غني مشرب بصوص الكاكاو وكريمة البريجاديرو الفردية.",
+          "details": {
+            "primary": "حجم فردي",
+            "secondary": "طازج يومياً",
+            "icon": "gift"
+          }
         },
         {
           "id": "cup-despacito-large",
           "name": "ديسباسيتو كبير",
           "price": 45,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Large Despacito Chocolate Bowl",
+          "description": "طبقات كيك الشوكولاتة الكثيفة مع صوص الكاكاو والكريمة وقطع الشوكولاتة.",
+          "details": {
+            "primary": "حجم كبير",
+            "secondary": "شوكولاتة مكثفة",
+            "icon": "gift"
+          }
         },
         {
           "id": "cup-fudge",
           "name": "كاب فدج",
           "price": 25,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Chocolate Fudge Dessert Cup",
+          "description": "كاب فدج الشوكولاتة الداكنة بطبقات جناش ناعمة وتغليف محكم.",
+          "details": {
+            "primary": "شوكولاتة فدج",
+            "secondary": "تغليف محكم",
+            "icon": "gift"
+          }
         },
         {
           "id": "cup-red-velvet",
           "name": "كاب ريد فلفت",
           "price": 20,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Red Velvet Cream Cup",
+          "description": "كاب كيك الريد فلفت الطري مع طبقات كريمة الجبنة الناعمة.",
+          "details": {
+            "primary": "كريمة الجبنة",
+            "secondary": "تغليف محكم",
+            "icon": "gift"
+          }
         },
         {
           "id": "cup-gateaux-small",
           "name": "كاب جاتوه صغير",
           "price": 10,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Mini Gateaux Dessert Cup",
+          "description": "كاب جاتوه فردي بطبقات الإسفنج والكريمة للتذوق السريع.",
+          "details": {
+            "primary": "حجم صغير",
+            "secondary": "جاهز للتقديم",
+            "icon": "gift"
+          }
         },
         {
           "id": "cup-gateaux-large",
           "name": "كاب جاتوه كبير",
           "price": 15,
           "image": "",
-          "available": true
+          "available": true,
+          "nameEn": "Large Gateaux Dessert Cup",
+          "description": "كاب جاتوه حجم كبير بطبقات الإسفنج الطري والكريمة والصوص.",
+          "details": {
+            "primary": "حجم كبير",
+            "secondary": "جاهز للتقديم",
+            "icon": "gift"
+          }
         }
       ],
       "description": "أكواب الحلويات المعاصرة والديسباسيتو البرازيلي الغني بالشوكولاتة والكريمة، جاهزة للاستمتاع الفردي الفوري."
@@ -567,7 +940,31 @@
           "available": true
         }
       ],
-      "description": "تورتات احتفالية بتصاميم عصرية ونكهات متباينة (نصف فواكه طازجة ونصف شوكولاتة أو فستق خالص) تناسب جميع المقاسات."
+      "description": "تورتات احتفالية بتصاميم عصرية ونكهات متباينة (نصف فواكه طازجة ونصف شوكولاتة أو فستق خالص) تناسب جميع المقاسات.",
+      "displayMode": "table",
+      "tableConfig": {
+        "badge": "تورتات أعياد الميلاد والمناسبات",
+        "title": "جدول مقاسات وأسعار التورت المعتمدة",
+        "subtitle": "جميع التورت تُحضر بإسفنج طازج محشو بكريمة الموس الفاخرة، ومتاحة بخيارات النصفين (فواكه طبيعية وشوكولاتة روشيه أو لوتس وفستق).",
+        "sizeColumnLabel": "المقاس بالقطر",
+        "priceColumnLabel": "السعر المعتمد",
+        "showcase": [
+          {
+            "id": "special-fruit-torte",
+            "title": "تورتة سبيشال فواكه",
+            "subtitle": "مقاسات من 18 إلى 26",
+            "image": "",
+            "isPriceSubtitle": false
+          },
+          {
+            "id": "romantic-heart-torte",
+            "title": "تورتة القلب الرومانسية",
+            "subtitle": "220 - 350 ج.م",
+            "image": "",
+            "isPriceSubtitle": true
+          }
+        ]
+      }
     }
   ],
   "footer": {

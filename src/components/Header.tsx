@@ -1,49 +1,10 @@
 import { memo } from "react";
-import type { BrandInfo, HeroHighlight } from "../types/menu";
+import type { BrandInfo } from "../types/menu";
 import { ContactLinks } from "./ContactLinks";
 import { MenuImage } from "./MenuImage";
 
 interface HeaderProps {
   brand: BrandInfo;
-}
-
-function HighlightIcon({ icon }: { icon: HeroHighlight["icon"] }) {
-  if (icon === "star") {
-    return (
-      <svg
-        width="20"
-        height="20"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="2"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        className="hero-highlight-icon hero-highlight-icon--gold"
-        aria-hidden="true"
-      >
-        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
-      </svg>
-    );
-  }
-
-  return (
-    <svg
-      width="20"
-      height="20"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      className="hero-highlight-icon hero-highlight-icon--forest"
-      aria-hidden="true"
-    >
-      <circle cx="12" cy="8" r="6" />
-      <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
-    </svg>
-  );
 }
 
 export const Header = memo(function Header({ brand }: HeaderProps) {
@@ -120,20 +81,6 @@ export const Header = memo(function Header({ brand }: HeaderProps) {
                 <h2 className="hero-heading">{hero.title}</h2>
                 <p className="hero-subtitle">{hero.subtitle}</p>
                 <p className="hero-body">{hero.body}</p>
-
-                {hero.highlights.length > 0 ? (
-                  <div className="hero-highlights">
-                    {hero.highlights.map((item) => (
-                      <div key={item.title} className="hero-highlight-card">
-                        <HighlightIcon icon={item.icon} />
-                        <div className="hero-highlight-text">
-                          <span className="hero-highlight-title">{item.title}</span>
-                          <span className="hero-highlight-subtitle">{item.subtitle}</span>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                ) : null}
               </div>
 
               <div className="hero-media-frame">

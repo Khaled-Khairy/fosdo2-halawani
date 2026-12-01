@@ -69,6 +69,13 @@ function assertValidMenuData(data: unknown): MenuData {
     if (typeof categoryRecord.name !== "string" || !Array.isArray(categoryRecord.products)) {
       throw new Error(`Invalid category structure for "${categoryRecord.id}"`);
     }
+    if (
+      categoryRecord.displayMode !== undefined &&
+      categoryRecord.displayMode !== "grid" &&
+      categoryRecord.displayMode !== "table"
+    ) {
+      throw new Error(`Invalid displayMode for category "${categoryRecord.id}"`);
+    }
 
     for (const prod of categoryRecord.products) {
       if (!prod || typeof prod !== "object") {
