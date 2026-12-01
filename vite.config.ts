@@ -1,5 +1,5 @@
 import react from "@vitejs/plugin-react";
-import { defineConfig, type Plugin } from "vite";
+import { defineConfig, type HtmlTagDescriptor, type Plugin } from "vite";
 
 function resolveSiteUrl(): string | null {
   const vercelUrl =
@@ -24,26 +24,34 @@ function absoluteSocialMetaPlugin(): Plugin {
         return html;
       }
 
+      const imageUrl = `${siteUrl}/images/hero.jpg`;
       const rewritten = html.replaceAll(
         'content="/images/hero.jpg"',
-        `content="${siteUrl}/images/hero.jpg"`,
+        `content="${imageUrl}"`,
       );
 
-      return {
-        html: rewritten,
-        tags: [
-          {
-            tag: "meta",
-            attrs: { property: "og:url", content: `${siteUrl}/` },
-            injectTo: "head",
-          },
-          {
-            tag: "link",
-            attrs: { rel: "canonical", href: `${siteUrl}/` },
-            injectTo: "head",
-          },
-        ],
-      };
+      const tags: HtmlTagDescriptor[] = [
+        {
+          tag: "meta",
+          attrs: { property: "og:url", content: `${siteUrl}/` },
+          injectTo: "head",
+        },
+        {
+          tag: "link",
+          attrs: { rel: "canonical", href: `${siteUrl}/` },
+          injectTo: "head",
+        },
+      ];
+
+      if (siteUrl.startsWith("https://")) {
+        tags.push({
+          tag: "meta",
+          attrs: { property: "og:image:secure_url", content: imageUrl },
+          injectTo: "head",
+        });
+      }
+
+      return { html: rewritten, tags };
     },
   };
 }
